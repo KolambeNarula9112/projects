@@ -1,4 +1,4 @@
-## 0.0.1
+## 1.0.0
 
 - Initial release with `CopyToClipboardButton` and `PasteFromClipboardButton`.
 - Support for static and dynamic text copying.
